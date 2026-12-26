@@ -54,7 +54,7 @@ Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** po
 Included options: God Mode, Infinite Ammo, +50,000 Money, +1000 HP, All Weapons, +999 All Ammo, Kill All Zombies, Full Bright, Win Level, Unstuck Player, and Gameplay Resolution (`[1280x720]` / `[960x540]`).
 
 ## Quick Install (Nintendo Switch)
-1. Download the latest `ZombieShooter_Switch_v1.2.3.zip` from the [Releases](../../releases) page and extract `ZombieShooter.nro` to your SD card:
+1. Download the latest `ZombieShooter_Switch_v1.2.3 english.zip` from the [Releases](../../releases) page and extract `ZombieShooter.nro` to your SD card:
    ```text
    sdmc:/switch/zombieshooter/ZombieShooter.nro
    ```
@@ -72,7 +72,7 @@ Included options: God Mode, Infinite Ammo, +50,000 Money, +1000 HP, All Weapons,
 > **Lưu ý bản quyền:** Kho mã nguồn này chỉ chứa engine port và file `.nro` cho Nintendo Switch, **không bao gồm** dữ liệu gốc của game. Bạn cần tự chép dữ liệu từ bản **Zombie Shooter** PC/Steam của mình.
 
 ### Cài đặt trên Nintendo Switch
-1. Tải file `ZombieShooter_Switch_v1.2.3.zip` ở mục [Releases](../../releases) và giải nén vào thẻ nhớ Switch sao cho đúng đường dẫn:
+1. Tải file `ZombieShooter_Switch_vietnamese.zip` ở mục [Releases](../../releases) và giải nén vào thẻ nhớ Switch sao cho đúng đường dẫn:
    ```text
    sdmc:/switch/zombieshooter/ZombieShooter.nro
    ```
