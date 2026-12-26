@@ -1,9 +1,9 @@
 # ZombieShooter-NX
-<img width="1280" height="720" alt="2026122611241400" src="https://github.com/user-attachments/assets/36dcadf9-9f2e-4ab0-ab26-c4a6a978dff5" />
+
 Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** powered by [OpenGromada](https://github.com/siohaza/OpenGromada) (`portable` branch, `GAME_ZS1`), [sdl3-switch](https://github.com/neomody77/sdl3-switch), and `libnx`.
 
 > **Important Legal Notice:** This repository contains **only** the open-source engine port, Nintendo Switch fixes, and build scripts. **No copyrighted game assets, maps, music, sound effects, or Nintendo encryption keys are included.** You must supply the data files from your own legally owned PC/Steam copy of *Zombie Shooter*.
-<img width="1280" height="720" alt="2026122611265000" src="https://github.com/user-attachments/assets/dfce1cb3-01ca-4c77-9dc8-2722fffebbd2" />
+
 ## Highlights (v1.2.3)
 - **Smooth Native 720p (`1280×720`) by Default:** Both menus and gameplay run at crisp native `1280×720` HD with zero resolution-switch snap between screens, backed by ARM64 NEON `-O3 -funroll-loops` hot rasterizers, zero-allocation `FlatPtrSet` sprite tracking, and fast 64-bit `ClearScreen()`. An optional `[960x540]` Smooth mode is also available live in the Switch Menu.
 - **PC-Like Free-Aim & Dual Input:**
@@ -19,14 +19,14 @@ Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** po
 - **Crisp Built-In Switch Overlay Menu (`L + R + (-)` or `L3 + R3`):** Rendered with a bold 8×8 IBM VGA bitmap font, offering live resolution switching and optional cheats.
 - **Full Game Mode Support:** Campaign (`Level_01`–`Level_11`), Survive (`survive_01`–`survive_02`), Gun Stand, RPG skill upgrades, and 4-tier weapon upgrades.
 - **Homebrew NRO & Installable NSP Support:** Runs from Homebrew Menu (`ZombieShooter.nro`) or Home Menu (`Title ID: 01005A5331424F00`).
-<img width="1280" height="720" alt="2026122611240800" src="https://github.com/user-attachments/assets/a216514d-cdf8-42e4-be05-43f52c21e2bf" />
+
 ## Gameplay Resolution & Performance (Switch)
 - **Menus / Title / Shop / High Scores:** Always rendered at crisp **1280×720** native HD.
 - **Gameplay (Campaign & Survive):** Defaults to **1280×720 (Native HD)**, optimized for smooth Switch performance without overclocking. You can also toggle to **960×540 (Smooth)** anytime if you want extra headroom on intense Survive waves:
   1. Press **`L + R + (-)`** or **`L3 + R3`** to open the Switch Overlay Menu.
   2. Select **`Gameplay Res (Do phan giai)`** and press **`A`** to toggle between **`[1280x720]`** (Native HD, default) and **`[960x540]`** (Smooth).
   3. The change applies immediately and is saved automatically to `ZombieShooter.cfg` (`[display]` → `SwitchGameplayHD=1` for 1280×720, `SwitchGameplayHD=0` for 960×540).
-<img width="1280" height="720" alt="2026122611240400" src="https://github.com/user-attachments/assets/e5e69ab3-8240-421c-9db4-ca36cf3a1420" />
+
 ## Controls
 
 | Input | Action |
@@ -64,6 +64,41 @@ Included options: God Mode, Infinite Ammo, +50,000 Money, +1000 HP, All Weapons,
    - `objects.res`, `ZombieShooter.cfg`, `strings.ini`
    - `Font/`, `Maps/`, `Music/`, `Text/`, `Wav/`, `cursores/`, `vid/`
 3. Launch the Homebrew Menu via **Title Takeover** (hold **R** while launching any installed title for full RAM access) and start **Zombie Shooter**.
+
+## Hướng dẫn cài đặt & sử dụng (Tiếng Việt)
+
+> **Lưu ý bản quyền:** Kho mã nguồn này chỉ chứa engine port và file `.nro` cho Nintendo Switch, **không bao gồm** dữ liệu gốc của game. Bạn cần tự chép dữ liệu từ bản **Zombie Shooter** PC/Steam của mình.
+
+### Cài đặt trên Nintendo Switch
+1. Tải file `ZombieShooter_Switch_v1.2.3.zip` ở mục [Releases](../../releases) và giải nén vào thẻ nhớ Switch sao cho đúng đường dẫn:
+   ```text
+   sdmc:/switch/zombieshooter/ZombieShooter.nro
+   ```
+2. Chép toàn bộ dữ liệu game từ thư mục cài đặt **Zombie Shooter** bản PC/Steam vào đúng đường dẫn:
+   ```text
+   sdmc:/switch/zombieshooter/data/
+   ```
+   Các file và thư mục bắt buộc phải có bên trong `data/`:
+   - `objects.res`, `ZombieShooter.cfg`, `strings.ini`
+   - `Font/`, `Maps/`, `Music/`, `Text/`, `Wav/`, `cursores/`, `vid/`
+3. Mở Homebrew Menu bằng chế độ **Title Takeover** (giữ nút **R** khi mở một game bất kỳ đã cài trên máy để cấp đủ RAM) rồi chạy **Zombie Shooter**.
+
+### Phím điều khiển cơ bản
+- **Cần trái / D-Pad:** Di chuyển
+- **Cần phải / Cảm ứng:** Ngắm tự do như chuột PC (hỗ trợ chạm trực tiếp màn hình ở Menu, Shop và khi bắn)
+- **ZR:** Bắn
+- **ZL / X:** Di chuyển theo tâm ngắm / Kích nổ Nuke
+- **L / R:** Đổi súng trước / sau
+- **A:** Xác nhận / Chơi lại / Tiếp tục / Thoát trụ súng (Gun Stand)
+- **Y:** Bật / Tắt đèn pin
+- **- (Trừ):** Bật / Tắt bảng thông số (HUD)
+- **+ (Cộng) / B:** Tạm dừng / Quay lại
+
+### Bảng Switch Menu (Cheat & Độ phân giải)
+- **Mở / Đóng bảng:** Bấm tổ hợp **`L + R + (-)`** hoặc **`L3 + R3`** (nhấn cùng lúc 2 cần analog).
+- **Điều khiển trong bảng:** `D-Pad Lên / Xuống` chọn mục, **`A`** bật/chạy, **`B`** hoặc **`+`** đóng bảng.
+- **Đổi độ phân giải trực tiếp:** Game mặc định chạy mượt ở **`1280×720` (HD gốc)**. Nếu chơi chế độ Survive đông quái muốn thêm FPS, vào mục **`Gameplay Res (Do phan giai)`** bấm **`A`** để chuyển sang **`[960x540]`** (tự động lưu vào `ZombieShooter.cfg`).
+- **Các tính năng hỗ trợ có sẵn:** Bất tử (God Mode), Vô hạn đạn, +50.000 Tiền, +1000 Máu, Mở tất cả súng, Full đạn, Diệt hết quái, Sáng bản đồ, Qua màn ngay, Gỡ kẹt góc.
 
 ## Building from Source
 
