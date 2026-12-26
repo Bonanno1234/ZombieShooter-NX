@@ -1,8 +1,9 @@
 # ZombieShooter-NX
-
+<img width="1280" height="720" alt="2026122611241400" src="https://github.com/user-attachments/assets/8939bf70-1df4-4f12-8b74-ec435a2ec486" />
 Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** powered by [OpenGromada](https://github.com/siohaza/OpenGromada) (`portable` branch, `GAME_ZS1`), [sdl3-switch](https://github.com/neomody77/sdl3-switch), and `libnx`.
 
 > **Important Legal Notice:** This repository contains **only** the open-source engine port, Nintendo Switch fixes, and build scripts. **No copyrighted game assets, maps, music, sound effects, or Nintendo encryption keys are included.** You must supply the data files from your own legally owned PC/Steam copy of *Zombie Shooter*.
+<img width="1280" height="720" alt="2026122611240800" src="https://github.com/user-attachments/assets/bb249dd0-fba0-4b89-8e00-11ca14b321db" />
 
 ## Highlights (v1.2.3)
 - **Smooth Native 720p (`1280×720`) by Default:** Both menus and gameplay run at crisp native `1280×720` HD with zero resolution-switch snap between screens, backed by ARM64 NEON `-O3 -funroll-loops` hot rasterizers, zero-allocation `FlatPtrSet` sprite tracking, and fast 64-bit `ClearScreen()`. An optional `[960x540]` Smooth mode is also available live in the Switch Menu.
@@ -19,6 +20,7 @@ Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** po
 - **Crisp Built-In Switch Overlay Menu (`L + R + (-)` or `L3 + R3`):** Rendered with a bold 8×8 IBM VGA bitmap font, offering live resolution switching and optional cheats.
 - **Full Game Mode Support:** Campaign (`Level_01`–`Level_11`), Survive (`survive_01`–`survive_02`), Gun Stand, RPG skill upgrades, and 4-tier weapon upgrades.
 - **Homebrew NRO & Installable NSP Support:** Runs from Homebrew Menu (`ZombieShooter.nro`) or Home Menu (`Title ID: 01005A5331424F00`).
+<img width="1280" height="720" alt="2026122611265000" src="https://github.com/user-attachments/assets/e72bf828-b019-4fd5-8587-083eb35ed307" />
 
 ## Gameplay Resolution & Performance (Switch)
 - **Menus / Title / Shop / High Scores:** Always rendered at crisp **1280×720** native HD.
@@ -26,7 +28,7 @@ Native **Nintendo Switch** port of **Zombie Shooter (2007/2008, Sigma Team)** po
   1. Press **`L + R + (-)`** or **`L3 + R3`** to open the Switch Overlay Menu.
   2. Select **`Gameplay Res (Do phan giai)`** and press **`A`** to toggle between **`[1280x720]`** (Native HD, default) and **`[960x540]`** (Smooth).
   3. The change applies immediately and is saved automatically to `ZombieShooter.cfg` (`[display]` → `SwitchGameplayHD=1` for 1280×720, `SwitchGameplayHD=0` for 960×540).
-
+<img width="1280" height="720" alt="2026122611240400" src="https://github.com/user-attachments/assets/32980ce9-0464-4b63-8dd7-fda465b502d2" />
 ## Controls
 
 | Input | Action |
